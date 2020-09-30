@@ -8,3 +8,10 @@ La línea de código anterior va a ir mostrando paso a paso el proceso de instal
 Con Homebrew instalado, se necesita abrir una nueva ventana de terminal y copiar el siguiente código:
 
 `brew install libomp`
+
+La línea de código anterior va a instalar la librería de OpenMP de una manera sencilla, de hecho, agregando esa línea de código instalará todos los archivos que sean necesarios para poder utilizar OpenMP.
+Si por alguna razón ya no queremos la librería de OpenMP en el sistema operativo, se puede copar el siguiente código:
+
+`brew unlink libomp`
+
+Y lo que hará es eliminar todos los archivos de OpenMP que hayan sido instalados mediante Homebrew.
