@@ -27,3 +27,5 @@ Para poder observar la salida del programa es mediante la siguiente línea de c�
 `./xxx`
 
 Lo que hace la línea de código anterior es correr el programa cambiando _xxx_ por el nombre que hayas puesto cuando se compiló el programa.
+
+Con la librería de OpenMP instalada, ya se puede comenzar a hacer el programa de multiplicación de matrices.
