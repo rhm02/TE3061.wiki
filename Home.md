@@ -4,3 +4,7 @@ Para poder instalar OpenMP en macOS Catalina, se necesita tener instalado Homebr
 `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
 
 La línea de código anterior va a ir mostrando paso a paso el proceso de instalación, de igual forma irá notificando qué es lo que se estará haciendo y siempre esperará una confirmación del usuario en cada paso para poder seguir con todo el proceso de instalación.
+
+Con Homebrew instalado, se necesita abrir una nueva ventana de terminal y copiar el siguiente código:
+
+`brew install libomp`
