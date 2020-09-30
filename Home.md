@@ -15,3 +15,15 @@ Si por alguna razón ya no queremos la librería de OpenMP en el sistema operati
 `brew unlink libomp`
 
 Y lo que hará es eliminar todos los archivos de OpenMP que hayan sido instalados mediante Homebrew.
+
+Una vez instalado OpenMP en el sistema operativo, ya se puede hacer uso de la librería para compilar cualquier código que haga uso de la misma mediante el siguiente código:
+
+`clang -Xpreprocessor -fopenmp -lomp file.c -o xxx`
+
+En la línea de código anterior es necesario cambiar el nombre de _file.c_ por el nombre de tu programa junto con la extensión apropiada y _xxx_ es el nombre que se le dará al archivo para poder observar la salida.
+
+Para poder observar la salida del programa es mediante la siguiente línea de código:
+
+`./xxx`
+
+Lo que hace la línea de código anterior es correr el programa cambiando _xxx_ por el nombre que hayas puesto cuando se compiló el programa.
