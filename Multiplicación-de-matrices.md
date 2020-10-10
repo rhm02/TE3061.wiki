@@ -111,4 +111,4 @@ Método unrolled: 6.076497 segundos
 Paralelizado: 2.769223 segundos
 
 
-transformación de una imagen a color en escala de grises, usando y sin usar MALLOC
+[Transformación de una imagen a color en escala de grises](https://github.com/rhm02/TE3061/wiki/Transformación-de-una-imagen-a-color-en-escala-de-grises)
