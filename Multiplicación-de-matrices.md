@@ -109,3 +109,6 @@ Método unrolled and jammed: 5.281011 segundos
 Método unrolled: 6.076497 segundos
 
 Paralelizado: 2.769223 segundos
+
+
+transformación de una imagen a color en escala de grises, usando y sin usar MALLOC
