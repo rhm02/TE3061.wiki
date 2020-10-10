@@ -103,6 +103,9 @@ La ventaja de poder paralelizar cualquier código es la rapidez con la que se ej
 En este caso, para la multiplicación de dos matrices de nxn, tendría que ser una n lo suficientemente grande para poder observar ese tiempo menor.
 
 A continuación se muestran los tiempos de cada código para una matriz de n = 1000
+
 Método unrolled and jammed: 5.281011 segundos
+
 Método unrolled: 6.076497 segundos
+
 Paralelizado: 2.769223 segundos
