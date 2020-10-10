@@ -1,3 +1,3 @@
-### Sin usar malloc
+### Sin usar MALLOC
 
-### Usando malloc
+### Usando MALLOC
