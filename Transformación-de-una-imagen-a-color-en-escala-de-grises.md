@@ -18,5 +18,47 @@ for(int i=0; i<54; i++) {
 ```
 
 ### Sin usar MALLOC
+```c
+#pragma omp for
+for(int i = 0; i < 927361; i++){
+	b = fgetc(image);
+	g = fgetc(image);
+	r = fgetc(image);
+	i++;
+	pixel = 0.21*r + 0.72*g + 0.07*b;
+	fputc(pixel, outputImage);
+	fputc(pixel, outputImage);
+	fputc(pixel, outputImage);
+}
+```
 
 ### Usando MALLOC
+```c
+unsigned char* color;
+unsigned char* gris;
+
+color = (unsigned char*)malloc(927361*3*sizeof(unsigned char));
+gris = (unsigned char*)malloc(927361*3*sizeof(unsigned char));
+
+for(int i = 0; i < 927361*3; i+=3){
+        *(color + i) = fgetc(image);
+	*(color + i+1) = fgetc(image);
+	*(color + i+2) = fgetc(image);
+}    
+#pragma omp for
+	for(int i = 54; i < 927361*3; i+=3){
+                r = *(color + i);
+		g = *(color + i+1);
+		b = *(color + i+2);
+		unsigned char pixel = 0.21*r + 0.72*g + 0.07*b;
+		*(gris+i) = pixel;
+		*(gris+i+1) = pixel;
+		*(gris+i+2) = pixel;
+	}
+    for (int i = 54; i < 927361*3; i++)
+    {
+    	fputc(*(gris+i), outputImage);
+    }
+    free(color);
+    free(gris);
+```
