@@ -5,13 +5,16 @@ Las librerías que se van a usar para implementar los dos métodos son las sigui
 #include <stdlib.h>
 #include "omp.h"
 ```
+Se utiliza la siguiente parte del código para definir el número de threads que se van a usar gracias a la librería de OpenMP
+```c
+#define NUM_THREADS 100
+```
 
 ```c
 FILE *image, *outputImage, *lecturas;
 image = fopen("sample.bmp","rb");
 outputImage = fopen("img2_dd.bmp","wb");
 unsigned char r, g, b, pixel;
-omp_set_num_threads(100);
 for(int i=0; i<54; i++) {
    fputc(fgetc(image), outputImage);
 }
@@ -61,4 +64,11 @@ for(int i = 0; i < 927361*3; i+=3){
     }
     free(color);
     free(gris);
+```
+
+Después de usar o no MALLOC, al final del código van las siguientes líneas de código:
+```c
+fclose(image);
+fclose(outputImage);
+return 0;
 ```
