@@ -86,3 +86,5 @@ Imagen procesada sin utilizar malloc
 Como se puede notar, las dos imágenes procesadas son iguales. Esto es porque los dos procedimientos funcionan correctamente y los threads no tienen problemas de sincronización, por lo que la imagen se ve bien. Si los threads llegaran a tener problemas de sincronización, cada hilo agarraría pixeles sin estar acomodados y la imagen resultante sería algo similar a:
 
 ![](https://github.com/rhm02/TE3061/blob/master/img4_dd.bmp)
+
+Lo que sucede en la imagen anterior es que cada hilo va agarrando pixeles de la imagen original y los va transformando a escala de grises pero sin tomarle importancia al orden necesario que requiere, para evitar esas líneas y que la imagen se esté distorsionando.
