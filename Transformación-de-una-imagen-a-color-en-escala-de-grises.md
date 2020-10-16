@@ -1,4 +1,4 @@
-![Malloc](img2_dd.bmp)### Cosas en común
+### Cosas en común
 Las librerías que se van a usar para implementar los dos métodos son las siguientes:
 ```c
 #include <stdio.h>
@@ -74,4 +74,5 @@ return 0;
 ```
 
 ### Resultados
-![](https://github.com/rhm02/TE3061/blob/master/sample.bmp)
+![Imagen original](https://github.com/rhm02/TE3061/blob/master/sample.bmp)
+![Procesamiento de imagen utilizando malloc](https://github.com/rhm02/TE3061/blob/master/img2_dd.bmp)
