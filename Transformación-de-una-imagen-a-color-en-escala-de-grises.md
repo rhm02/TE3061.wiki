@@ -74,5 +74,7 @@ return 0;
 ```
 
 ### Resultados
+Imagen original que será procesada 
 ![Imagen original](https://github.com/rhm02/TE3061/blob/master/sample.bmp)
+Imagen procesada utilizando malloc
 ![Procesamiento de imagen utilizando malloc](https://github.com/rhm02/TE3061/blob/master/img2_dd.bmp)
