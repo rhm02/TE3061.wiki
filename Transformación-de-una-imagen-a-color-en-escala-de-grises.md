@@ -72,3 +72,6 @@ fclose(image);
 fclose(outputImage);
 return 0;
 ```
+
+### Resultados
+![](https://github.com/rhm02/TE3061/blob/master/sample.bmp)
