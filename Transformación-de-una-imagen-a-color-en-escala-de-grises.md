@@ -1,4 +1,4 @@
-### Cosas en común
+![Malloc](img2_dd.bmp)### Cosas en común
 Las librerías que se van a usar para implementar los dos métodos son las siguientes:
 ```c
 #include <stdio.h>
